@@ -92,7 +92,7 @@
         game_layer {
             bindings = <
                 &kp ESC  &kp N1          &kp N2   &kp N3    &kp N4    &kp N5                                 &kp N6         &kp N7     &kp N8         &kp N9      &kp N0     &kp BSPC
-                &kp TAB  &kp TAB         &kp Q    &socd2 W  &kp E     &kp R                                  &kp Y          &kp U      &kp I          &kp O       &kp P      &kp LBKT
+                &kp F3   &kp TAB         &kp Q    &socd2 W  &kp E     &kp R                                  &kp Y          &kp U      &kp I          &kp O       &kp P      &kp LBKT
                 &kp F2   &kp LEFT_SHIFT  &socd A  &socd2 S  &socd D   &kp F                                  &kp H          &kp J      &kp K          &kp L       &kp SEMI   &kp SQT
                 &kp F1   &kp LCTRL       &kp Z    &kp X     &kp C     &kp V         &none        &none       &kp N          &kp M      &kp COMMA      &kp PERIOD  &kp SLASH  &kp RIGHT_BRACKET
                                          &tog 1   &none     &kp LWIN  &kp LEFT_ALT  &kp SPACE    &kp RETURN  &kp RIGHT_ALT  &kp RCTRL  &kp RIGHT_WIN  &none
