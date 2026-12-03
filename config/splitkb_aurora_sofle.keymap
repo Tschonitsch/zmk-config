@@ -38,12 +38,6 @@
             bindings = <&msc>, <&msc>;
             tap-ms = <20>;
         };
-        mmv: mmv {
-            compatible = "zmk,behavior-mouse-move";
-            #binding-cells = <1>;
-            time-to-max-speed-ms = <0>;
-            acceleration-exponent = <1>;
-        };
     };
     keymap {
         compatible = "zmk,keymap";
@@ -74,8 +68,8 @@
             >;
 
             sensor-bindings = <
-                &mmv MOVE_X
-                &mmv MOVE_Y
+                &msc_rotate SCRL_UP SCRL_DOWN
+                &inc_dec_kp C_VOL_DN C_VOL_UP
             >;
         };
         // ---------- Base Layer ----------
